@@ -1,0 +1,64 @@
+Job started on della-l05g6 at Sat May  2 11:53:06 PM EDT 2026
+=========================================
+Starting FLUX Image Editing...
+Loading ControlNet adapter...
+Loading base FLUX Img2Img pipeline...
+
+Loading JSON configurations...
+Loaded 1 configuration files.
+
+Starting batch generation...
+  🖌️ 00100_age_edit_elderly_0.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_elderly_1.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_elderly_2.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_elderly_3.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_elderly_4.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_teenager_0.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_teenager_1.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_teenager_2.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_teenager_3.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_teenager_4.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_elderly_0.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_elderly_1.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_elderly_2.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_elderly_3.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_elderly_4.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_teenager_0.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_teenager_1.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_teenager_2.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_teenager_3.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_teenager_4.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00240_age_edit_elderly_0.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00240_age_edit_elderly_1.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00240_age_edit_elderly_2.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00240_age_edit_elderly_3.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00240_age_edit_elderly_4.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00240_age_edit_teenager_0.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00240_age_edit_teenager_1.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00240_age_edit_teenager_2.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00240_age_edit_teenager_3.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00240_age_edit_teenager_4.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00247_age_edit_elderly_0.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00247_age_edit_elderly_1.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00247_age_edit_elderly_2.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00247_age_edit_elderly_3.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00247_age_edit_elderly_4.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00247_age_edit_teenager_0.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00247_age_edit_teenager_1.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00247_age_edit_teenager_2.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00247_age_edit_teenager_3.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00247_age_edit_teenager_4.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00238_age_edit_elderly_0.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00238_age_edit_elderly_1.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00238_age_edit_elderly_2.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00238_age_edit_elderly_3.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00238_age_edit_elderly_4.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00238_age_edit_teenager_0.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00238_age_edit_teenager_1.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00238_age_edit_teenager_2.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00238_age_edit_teenager_3.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00238_age_edit_teenager_4.png | Strength: 0.75 | Control Scale: 0.45 | End Step: 0.25
+
+✅ Processing complete. Total images: 50
+=========================================
+Job completed successfully at Sun May  3 12:07:09 AM EDT 2026

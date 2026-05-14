@@ -1,0 +1,37 @@
+Job started on della-l01g5 at Sun May  3 12:07:54 AM EDT 2026
+=========================================
+Starting FLUX Image Editing...
+Loading ControlNet adapter...
+Loading base FLUX Img2Img pipeline...
+
+Loading JSON configurations...
+Loaded 1 configuration files.
+
+Starting batch generation...
+  🖌️ 00100_age_edit_freckles_0.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_freckles_1.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_freckles_2.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_heavy_freckles_0.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_heavy_freckles_1.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_heavy_freckles_2.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_mole_0.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_mole_1.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_mole_2.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_multiple_moles_0.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_multiple_moles_1.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_multiple_moles_2.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_dramatic_makeup_0.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_dramatic_makeup_1.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_dramatic_makeup_2.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_lipstick_focus_0.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_lipstick_focus_1.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_lipstick_focus_2.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_eye_makeup_0.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_eye_makeup_1.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00100_age_edit_eye_makeup_2.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_freckles_0.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_freckles_1.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_freckles_2.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_heavy_freckles_0.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_heavy_freckles_1.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25
+  🖌️ 00276_age_edit_heavy_freckles_2.png | Strength: 0.6 | Control Scale: 0.45 | End Step: 0.25

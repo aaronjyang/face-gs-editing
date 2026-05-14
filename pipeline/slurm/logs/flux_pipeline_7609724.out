@@ -1,0 +1,25 @@
+Job started on della-l01g6 at Sat May  2 06:47:02 PM EDT 2026
+=========================================
+Starting FLUX Image Editing...
+Loading ControlNet adapter...
+Loading base FLUX Img2Img pipeline...
+
+Loading JSON configurations...
+Loaded 1 configuration files.
+
+Starting batch generation...
+
+--- Processing base image: 00100.png ---
+  🖌️ Generating: 00100_mustache_force_flux_chevron_mustache.png
+     Params -> Strength: 0.75 | Control: 0.35 | Guidance: 4.0
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_force_flux_full_beard.png
+     Params -> Strength: 0.75 | Control: 0.35 | Guidance: 4.0
+  ✅ Saved.
+
+--- Processing base image: 00276.png ---
+  🖌️ Generating: 00276_mustache_force_flux_chevron_mustache.png
+     Params -> Strength: 0.75 | Control: 0.35 | Guidance: 4.0
+  ✅ Saved.
+  🖌️ Generating: 00276_mustache_force_flux_full_beard.png
+     Params -> Strength: 0.75 | Control: 0.35 | Guidance: 4.0

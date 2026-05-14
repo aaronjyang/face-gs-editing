@@ -1,0 +1,343 @@
+Job started on della-l05g6 at Sat May  2 11:38:57 AM EDT 2026
+=========================================
+Starting FLUX Image Editing...
+Loading ControlNet adapter...
+Loading base FLUX Img2Img pipeline...
+
+Loading JSON configurations...
+Loaded 1 configuration files.
+
+Starting batch generation...
+
+--- Processing base image: lekang.png ---
+  🖌️ Generating: lekang_mustache_stubble_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_stubble_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_stubble_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_pencil_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_pencil_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_pencil_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_chevron_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_chevron_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_chevron_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_goatee_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_goatee_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_goatee_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_full_beard_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_full_beard_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: lekang_mustache_full_beard_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+
+--- Processing base image: eisgruber.png ---
+  🖌️ Generating: eisgruber_mustache_stubble_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_stubble_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_stubble_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_pencil_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_pencil_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_pencil_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_chevron_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_chevron_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_chevron_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_goatee_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_goatee_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_goatee_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_full_beard_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_full_beard_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: eisgruber_mustache_full_beard_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+
+--- Processing base image: caleb.png ---
+  🖌️ Generating: caleb_mustache_stubble_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_stubble_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_stubble_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_pencil_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_pencil_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_pencil_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_chevron_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_chevron_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_chevron_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_goatee_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_goatee_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_goatee_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_full_beard_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_full_beard_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: caleb_mustache_full_beard_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+
+--- Processing base image: 01223.png ---
+  🖌️ Generating: 01223_mustache_stubble_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_stubble_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_stubble_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_pencil_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_pencil_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_pencil_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_chevron_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_chevron_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_chevron_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_goatee_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_goatee_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_goatee_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_full_beard_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_full_beard_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 01223_mustache_full_beard_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+
+--- Processing base image: 00145.png ---
+  🖌️ Generating: 00145_mustache_stubble_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_stubble_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_stubble_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_pencil_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_pencil_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_pencil_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_chevron_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_chevron_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_chevron_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_goatee_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_goatee_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_goatee_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_full_beard_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_full_beard_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00145_mustache_full_beard_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+
+--- Processing base image: felix.jpg ---
+  🖌️ Generating: felix_mustache_stubble_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_stubble_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_stubble_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_pencil_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_pencil_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_pencil_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_chevron_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_chevron_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_chevron_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_goatee_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_goatee_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_goatee_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_full_beard_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_full_beard_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: felix_mustache_full_beard_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+
+--- Processing base image: 00930.png ---
+  🖌️ Generating: 00930_mustache_stubble_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_stubble_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_stubble_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_pencil_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_pencil_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_pencil_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_chevron_mustache_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_chevron_mustache_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_chevron_mustache_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_goatee_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_goatee_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_goatee_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_full_beard_0.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_full_beard_1.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+  🖌️ Generating: 00930_mustache_full_beard_2.png
+     Params -> Strength: 0.42 | Control: 0.55 | Guidance: 4.5
+  ✅ Saved.
+
+🎉 Batch processing complete! Total new images generated: 105
+=========================================
+Job completed successfully at Sat May  2 11:55:18 AM EDT 2026

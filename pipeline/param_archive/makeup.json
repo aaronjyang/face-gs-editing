@@ -1,0 +1,16 @@
+{
+    "edit_name": "makeup_dramatic_demo",
+    "strength": 0.75,
+    "control_scale": 0.45,
+    "control_guidance_end": 0.25,
+    "guidance_scale": 4.0,
+    "num_inference_steps": 35,
+    "num_images_per_prompt": 20,
+    "prompts": {
+        "bold_glam": "Add bold glam makeup with full coverage foundation, sharp contour, strong highlight, dark defined eyebrows, thick mascara, winged eyeliner, and glossy lips. The makeup should be dramatic and clearly visible. Preserve the original person's identity, facial structure, lighting, and expression.",
+        "red_carpet": "Add high-end red carpet makeup with flawless skin, strong contouring, bright highlight, bold eyeliner, volumized lashes, and vivid lipstick. The effect should be striking and noticeable. Preserve identity and facial structure.",
+        "editorial": "Add dramatic editorial makeup with artistic bold eyeshadow, sharp eyeliner, high contrast contour, and glossy lips. The makeup should be stylized but realistic and very visible. Preserve identity and facial structure.",
+        "bold_lips_focus": "Add very bold vivid lipstick with crisp edges and rich color, along with subtle complementary makeup. The lips should be highly prominent and eye-catching. Preserve identity and facial structure.",
+        "intense_eyes": "Add dramatic smokey eyes with dark blended eyeshadow, heavy eyeliner, and thick lashes. The eyes should stand out strongly. Preserve identity, facial structure, and lighting."
+    }
+}

@@ -1,0 +1,82 @@
+Job started on della-l01g3 at Sat May  2 06:04:52 PM EDT 2026
+=========================================
+Starting FLUX Image Editing...
+Loading ControlNet adapter...
+Loading base FLUX Img2Img pipeline...
+
+Loading JSON configurations...
+Loaded 1 configuration files.
+
+Starting batch generation...
+
+--- Processing base image: 00100.png ---
+  🖌️ Generating: 00100_mustache_stubble_0.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_stubble_1.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_stubble_2.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_pencil_mustache_0.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_pencil_mustache_1.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_pencil_mustache_2.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_chevron_mustache_0.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_chevron_mustache_1.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_chevron_mustache_2.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_goatee_0.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_goatee_1.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_goatee_2.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_full_beard_0.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_full_beard_1.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00100_mustache_full_beard_2.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+
+--- Processing base image: 00276.png ---
+  🖌️ Generating: 00276_mustache_stubble_0.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00276_mustache_stubble_1.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00276_mustache_stubble_2.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00276_mustache_pencil_mustache_0.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00276_mustache_pencil_mustache_1.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00276_mustache_pencil_mustache_2.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00276_mustache_chevron_mustache_0.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5
+  ✅ Saved.
+  🖌️ Generating: 00276_mustache_chevron_mustache_1.png
+     Params -> Strength: 0.6 | Control: 0.5 | Guidance: 7.5

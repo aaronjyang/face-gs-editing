@@ -1,0 +1,15 @@
+{
+    "edit_name": "mustache_final_push",
+    "strength": 0.75,
+    "control_scale": 0.45,
+    "control_guidance_end": 0.25,
+    "guidance_scale": 4.0,
+    "num_inference_steps": 35,
+    "num_images_per_prompt": 5,
+    "prompts": {
+        "pencil_mustache": "Add a clearly visible groomed dark pencil mustache only above the upper lip. Preserve the original person's identity, facial structure, skin texture, lighting, camera quality, and expression.",
+        "chevron_mustache": "Add a clearly visible bushy natural chevron mustache only above the upper lip. Preserve the original person's identity, facial structure, skin texture, lighting, camera quality, and expression.",
+        "goatee": "Add a neatly trimmed dark goatee and mustache only around the mouth and chin. Preserve the original person's identity, facial structure, skin texture, lighting, camera quality, and expression.",
+        "full_beard": "Add a heavy full beard only on the lower face and jawline. Preserve the original person's identity, facial structure, skin texture, lighting, camera quality, and expression."
+    }
+}

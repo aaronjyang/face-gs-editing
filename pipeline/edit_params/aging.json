@@ -1,0 +1,14 @@
+{
+    "edit_name": "makeup_visible_push",
+    "strength": 0.78,
+    "control_scale": 0.35,
+    "control_guidance_end": 0.18,
+    "guidance_scale": 4,
+    "num_inference_steps": 38,
+    "num_images_per_prompt": 20,
+    "prompts": {
+        "heavy_freckles": "Add dense dark brown freckles across the cheeks, nose bridge, and upper face. The freckles should be obvious, numerous, and clearly visible while preserving the same face.",
+        "dramatic_makeup": "Apply obvious clown makeup: white face, red nose, red lipstick over the lips and extending beyond, and exaggerated black eyeliner. The makeup should be very visible and unmistakable while preserving the same face, lighting, and expression.",
+        "lipstick_focus": "Apply bright saturated red lipstick only to the lips with crisp edges and glossy texture. The lipstick should be highly visible and unmistakable while preserving the same face, lighting, and expression."
+    }
+}

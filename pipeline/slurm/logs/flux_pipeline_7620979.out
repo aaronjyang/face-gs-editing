@@ -1,0 +1,66 @@
+Job started on della-l07g2 at Sun May  3 12:59:17 AM EDT 2026
+=========================================
+Starting FLUX Image Editing...
+Loading ControlNet adapter...
+Loading base FLUX Img2Img pipeline...
+
+Loading JSON configurations...
+Loaded 1 configuration files.
+
+Starting batch generation...
+  🖌️ 00100_makeup_visible_push_heavy_freckles_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_heavy_freckles_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_heavy_freckles_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_heavy_freckles_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_heavy_freckles_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_dramatic_makeup_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_dramatic_makeup_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_dramatic_makeup_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_dramatic_makeup_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_dramatic_makeup_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_lipstick_focus_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_lipstick_focus_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_lipstick_focus_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_lipstick_focus_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00100_makeup_visible_push_lipstick_focus_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_heavy_freckles_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_heavy_freckles_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_heavy_freckles_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_heavy_freckles_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_heavy_freckles_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_dramatic_makeup_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_dramatic_makeup_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_dramatic_makeup_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_dramatic_makeup_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_dramatic_makeup_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_lipstick_focus_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_lipstick_focus_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_lipstick_focus_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_lipstick_focus_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00276_makeup_visible_push_lipstick_focus_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_heavy_freckles_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_heavy_freckles_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_heavy_freckles_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_heavy_freckles_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_heavy_freckles_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_dramatic_makeup_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_dramatic_makeup_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_dramatic_makeup_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_dramatic_makeup_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_dramatic_makeup_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_lipstick_focus_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_lipstick_focus_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_lipstick_focus_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_lipstick_focus_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00240_makeup_visible_push_lipstick_focus_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_heavy_freckles_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_heavy_freckles_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_heavy_freckles_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_heavy_freckles_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_heavy_freckles_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_dramatic_makeup_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_dramatic_makeup_1.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_dramatic_makeup_2.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_dramatic_makeup_3.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_dramatic_makeup_4.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
+  🖌️ 00247_makeup_visible_push_lipstick_focus_0.png | Strength: 0.78 | Control Scale: 0.35 | End Step: 0.18
