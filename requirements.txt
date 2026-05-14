@@ -1,0 +1,8 @@
+# Lightweight runtime dependencies for public FaceGS helpers.
+# The full GPU editing stack additionally needs torch, transformers/diffusers,
+# nerfstudio, gsplat, and backend-specific model packages described in README.md.
+numpy>=1.23,<2.0
+Pillow>=10.0,<12.0
+PyYAML>=6.0,<7.0
+mediapipe==0.10.11
+opencv-python>=4.8,<5.0

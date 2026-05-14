@@ -1,0 +1,11 @@
+name: facegs
+channels:
+  - conda-forge
+dependencies:
+  - python=3.8
+  - pip
+  - numpy
+  - pillow
+  - pyyaml
+  - pip:
+      - -r requirements.txt
