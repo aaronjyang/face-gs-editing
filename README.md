@@ -1,4 +1,4 @@
-# FaceGS: Canonical-UV Editing for 3D Gaussian Heads
+# FaceGS: Anchor-View Face Editing for 3D Gaussian Splatting
 
 FaceGS edits a trained Nerfstudio Splatfacto / 3D Gaussian head model by rendering a small set of anchor views, editing those views with a selected 2D backend, back-projecting the masked edit into a canonical FLAME/VHAP UV atlas, and writing the resulting appearance delta back into each Gaussian's spherical-harmonic color parameters.
 
